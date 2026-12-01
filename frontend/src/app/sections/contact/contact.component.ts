@@ -20,6 +20,7 @@ const VALIDATED_FIELDS: FieldName[] = ['name', 'email', 'message'];
 
       <div class="relative mx-auto max-w-3xl px-6 lg:px-8">
         <div class="text-center">
+          <img src="/logo/exxacorp-pulpo-blanco.svg" alt="" width="140" height="100" loading="lazy" decoding="async" class="mx-auto mb-8 h-auto w-28 sm:w-36" />
           <span class="text-xs font-semibold tracking-wide text-violet-300 uppercase">{{ i18n.content().contact.eyebrow }}</span>
           <h2 id="contact-title" class="mt-3 text-3xl font-bold text-white sm:text-4xl">{{ i18n.content().contact.title }}</h2>
           <p class="mx-auto mt-4 max-w-xl text-base leading-relaxed text-violet-100/75">{{ i18n.content().contact.subtitle }}</p>
